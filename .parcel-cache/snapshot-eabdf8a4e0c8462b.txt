@@ -1,0 +1,13 @@
+12
+44C:\Users\HP\Documents\animation\animation.js134095793205448327 0
+59C:\Users\HP\Documents\animation\dist\animation.9e4c6fd2.css134095818382568509 0
+36C:\Users\HP\Documents\animation\dist134095818382607398 1
+41C:\Users\HP\Documents\animation\README.md134095794499374267 0
+41C:\Users\HP\Documents\animation\index.css134095792064882610 0
+42C:\Users\HP\Documents\animation\index.html134095792776831742 0
+58C:\Users\HP\Documents\animation\dist\animation.b75bd955.js134095818382289079 0
+62C:\Users\HP\Documents\animation\dist\animation.3464ddca.js.map134095818382379681 0
+58C:\Users\HP\Documents\animation\dist\animation.3464ddca.js134095818382289079 0
+63C:\Users\HP\Documents\animation\dist\animation.9e4c6fd2.css.map134095818382607398 0
+62C:\Users\HP\Documents\animation\dist\animation.b75bd955.js.map134095818382425046 0
+47C:\Users\HP\Documents\animation\dist\index.html134095818382245234 0
